@@ -23,8 +23,8 @@ import (
 
 	"github.com/SENERGY-Platform/converter/lib/converter/characteristics"
 	"github.com/SENERGY-Platform/marshaller/lib/api/messages"
-	v2 "github.com/SENERGY-Platform/marshaller/lib/marshaller/v2"
 	"github.com/SENERGY-Platform/marshaller/lib/marshaller/model"
+	v2 "github.com/SENERGY-Platform/marshaller/lib/marshaller/v2"
 )
 
 // TestMarshalInputPathSelection checks which of the input paths matching a controlling

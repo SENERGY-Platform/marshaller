@@ -95,7 +95,7 @@ func (this *Marshaller) getPathOptionsForService(service model.Service, function
 	return paths, nil, http.StatusOK
 }
 
-//result ist map of path to characteristic id
+// result ist map of path to characteristic id
 func (this *Marshaller) findPathsOfCharacteristicsInContents(contents []model.Content, characteristics map[string]bool) (result map[string]string) {
 	result = map[string]string{}
 	for _, c := range contents {
@@ -106,7 +106,7 @@ func (this *Marshaller) findPathsOfCharacteristicsInContents(contents []model.Co
 	return
 }
 
-//result ist map of path to characteristic id
+// result ist map of path to characteristic id
 func (this *Marshaller) findPathsInContentVariable(currentPath []string, variable model.ContentVariable, characteristics map[string]bool, pathSegmentPattern string) (result map[string]string) {
 	currentPath = append(currentPath, strings.ReplaceAll(pathSegmentPattern, "{{NAME}}", variable.Name))
 
